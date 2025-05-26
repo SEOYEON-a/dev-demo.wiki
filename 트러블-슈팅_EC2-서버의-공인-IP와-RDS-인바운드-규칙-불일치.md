@@ -18,4 +18,5 @@ RDS 보안 그룹에서 EC2의 퍼블릭 IP가 특정 IP주소로 되어있어�
 ![문제 해결](https://github.com/user-attachments/assets/c3c16f80-ef64-4c24-911b-e52d13b6cd2f)
 <br>
 ![문제 발생](https://github.com/user-attachments/assets/25f42a4c-4953-463a-84f7-713e1b232852)
+<br>
 ![문제 발생](https://github.com/user-attachments/assets/cfdcaa86-aca4-43e1-9a62-2aa9e772de85)
