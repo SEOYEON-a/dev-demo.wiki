@@ -1,4 +1,4 @@
-## STS 3 버전에서 프로젝트 빌드 에러
+## STS 3 버전에서 프로젝트 빌드 오류
 #### 1. 문제 발생
 ```
 Errors occurred during the build.
